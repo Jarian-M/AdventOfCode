@@ -8,7 +8,7 @@ public class Day1Jarian {
     public static int line = 1;
 
     public static void main(String[] args) throws FileNotFoundException{
-        File file = new File("day1Input.txt");
+        File file = new File("src/Day1Input.txt");
         Scanner scanner = new Scanner(file);
 
         while (scanner.hasNext()) {
