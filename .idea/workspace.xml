@@ -1,137 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="AutoImportSettings">
-    <option name="autoReloadType" value="SELECTIVE" />
-  </component>
   <component name="ChangeListManager">
-    <list default="true" id="38b620c4-8388-467e-a889-287af033402c" name="Changes" comment="Day1">
-      <change afterPath="$PROJECT_DIR$/src/Day3Input.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Day3Jarian.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Day2Jarian.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Day2Jarian.java" afterDir="false" />
-    </list>
+    <list default="true" id="cd56d2d1-e342-4d61-9fd3-f04d3cbebe6c" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="FileTemplateManagerImpl">
-    <option name="RECENT_TEMPLATES">
-      <list>
-        <option value="Class" />
-      </list>
-    </option>
-  </component>
-  <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
-  </component>
-  <component name="GitHubPullRequestSearchHistory">{
-  &quot;lastFilter&quot;: {
-    &quot;state&quot;: &quot;OPEN&quot;,
-    &quot;assignee&quot;: &quot;Jarian-M&quot;
-  }
-}</component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/Jarian-M/AdventOfCode2025.git",
-    "accountId": "b842cc61-ffa0-4db2-bd50-7c3f857970f1"
-  }
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8
 }]]></component>
-  <component name="ProblemsViewState">
-    <option name="selectedTabId" value="CurrentFile" />
-  </component>
-  <component name="ProjectColorInfo">{
-  &quot;associatedIndex&quot;: 5
-}</component>
-  <component name="ProjectId" id="36NwATgHLGKjwn9CujXmy8lIsqs" />
-  <component name="ProjectLevelVcsManager">
-    <ConfirmationsSetting value="2" id="Add" />
-  </component>
+  <component name="ProjectId" id="36ZEsbemu756I3NccveBhDR6GaE" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
-    "Application.Day1Jarian.executor": "Run",
-    "Application.Day2Jarian.executor": "Run",
-    "Application.Day3Jarian.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "project.kotlinCompiler",
-    "vue.rearranger.settings.migration": "true"
+    "onboarding.tips.debug.path": "C:/Users/JarianMartinez/IdeaProjects/AdventOfCode2025/src/Main.java"
   }
 }]]></component>
-  <component name="RecentsManager">
-    <key name="MoveFile.RECENT_KEYS">
-      <recent name="C:\Users\JarianMartinez\IdeaProjects\AdventOfCode2025\src" />
-    </key>
-  </component>
-  <component name="SharedIndexes">
-    <attachedChunks>
-      <set>
-        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.25410.129" />
-        <option value="bundled-js-predefined-d6986cc7102b-6a121458b545-JavaScript-IU-251.25410.129" />
-      </set>
-    </attachedChunks>
-  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="38b620c4-8388-467e-a889-287af033402c" name="Changes" comment="" />
-      <created>1764860194697</created>
+      <changelist id="cd56d2d1-e342-4d61-9fd3-f04d3cbebe6c" name="Changes" comment="" />
+      <created>1765205901169</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1764860194697</updated>
-      <workItem from="1765155285605" duration="3731000" />
+      <updated>1765205901169</updated>
     </task>
-    <task id="LOCAL-00001" summary="Day1">
-      <option name="closed" value="true" />
-      <created>1764860535650</created>
-      <option name="number" value="00001" />
-      <option name="presentableId" value="LOCAL-00001" />
-      <option name="project" value="LOCAL" />
-      <updated>1764860535650</updated>
-    </task>
-    <task id="LOCAL-00002" summary="Day1">
-      <option name="closed" value="true" />
-      <created>1764860932657</created>
-      <option name="number" value="00002" />
-      <option name="presentableId" value="LOCAL-00002" />
-      <option name="project" value="LOCAL" />
-      <updated>1764860932657</updated>
-    </task>
-    <task id="LOCAL-00003" summary="Day1">
-      <option name="closed" value="true" />
-      <created>1764861181760</created>
-      <option name="number" value="00003" />
-      <option name="presentableId" value="LOCAL-00003" />
-      <option name="project" value="LOCAL" />
-      <updated>1764861181760</updated>
-    </task>
-    <task id="LOCAL-00004" summary="Day1">
-      <option name="closed" value="true" />
-      <created>1764861558086</created>
-      <option name="number" value="00004" />
-      <option name="presentableId" value="LOCAL-00004" />
-      <option name="project" value="LOCAL" />
-      <updated>1764861558086</updated>
-    </task>
-    <option name="localTasksCounter" value="5" />
     <servers />
-  </component>
-  <component name="TypeScriptGeneratedFilesManager">
-    <option name="version" value="3" />
-  </component>
-  <component name="VcsManagerConfiguration">
-    <MESSAGE value="Day1" />
-    <option name="LAST_COMMIT_MESSAGE" value="Day1" />
   </component>
 </project>
