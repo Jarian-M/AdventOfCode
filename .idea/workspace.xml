@@ -5,10 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="cd56d2d1-e342-4d61-9fd3-f04d3cbebe6c" name="Changes" comment="Day4">
-      <change afterPath="$PROJECT_DIR$/src/Day5Input.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Day5Jarian.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Ingredients.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Day4Jarian.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Day4Jarian.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Day5Input.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/Day5Input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Day5Jarian.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Day5Jarian.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -48,16 +48,17 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.Day4Jarian.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/JarianMartinez/IdeaProjects/AdventOfCode2025/src/Main.java&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Day4Jarian.executor": "Run",
+    "Application.Day5Jarian.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "onboarding.tips.debug.path": "C:/Users/JarianMartinez/IdeaProjects/AdventOfCode2025/src/Main.java"
   }
-}</component>
+}]]></component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="cd56d2d1-e342-4d61-9fd3-f04d3cbebe6c" name="Changes" comment="" />
@@ -74,7 +75,15 @@
       <option name="project" value="LOCAL" />
       <updated>1765207118276</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Day4">
+      <option name="closed" value="true" />
+      <created>1765379931418</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1765379931418</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
